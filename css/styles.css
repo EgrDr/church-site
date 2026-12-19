@@ -763,7 +763,7 @@ overflow: visible;
 display: flex;
 flex-direction: column-reverse;
 height: auto;
-border-radius: 0;
+/* border-radius: 0; */
 overflow: visible;
 
 }
