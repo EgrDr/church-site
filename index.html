@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>wolvrn.ru</title>
+  <link rel="icon" href="/assets/icons/preview.ico">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <div class="wrapper">
+    <header class="site-header">
+      <div class="container">
+        <a href="index.html" class="logo">
+          <img class="logo-mark" src="/assets/icons/LogoVrn.png" alt="">
+        </a>
+        <!-- <nav class="main-nav">
+          <a href="about.html">О нас</a>
+          <a href="events.html">Богослужение</a>
+          <a href="contacts.html">Контакты</a>
+          <a href="#news">Новости</a>
+        </nav> -->
+        <nav class="mobile-nav">
+          <div id="menuToggle">
+            <input type="checkbox" id="menuCheckbox">
+            <span></span>
+            <span></span>
+            <span></span>
+            <ul id="menu">
+              <li>
+                <a class="menu__button" href="index.html">Главная</a>
+              </li>
+              <li>
+                <a class="menu__button" href="about.html">О нас</a>
+              </li>
+              <!-- <li>
+                <a class="menu__button" href="events.html">Богослужение</a>
+              </li> -->
+              <!-- <li>
+                <a class="menu__button" href="contacts.html">Контакты</a>
+              </li> -->
+            </ul>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container">
+        <div class="hero-track">
+          <ul class="slider is-initializing">
+            <li class="item active">
+              <img src="/assets/images/main.jpg" alt="Воскресное богослужение">
+              <div class="content">
+                <!-- <span class="label">Общее служение</span> -->
+                <h2 class="title">Добро пожаловать<br>в церковь «Слово жизни»</h2>
+              </div>
+            </li>
+            <li class="item next">
+              <img src="/assets/images/mld.jpg" alt="Молодежка">
+              <div class="content">
+                <!-- <span class="label">Молодежное служение</span> -->
+                <h2 class="title">Молодёжное<br>служение</h2>
+              </div>
+            </li>
+            <li class="item">
+              <img src="/assets/images/about.jpg" alt="Молодежь">
+              <div class="content">
+                <!-- <span class="label">Молитва</span> -->
+                <h2 class="title">Молитва</h2>
+              </div>
+            </li>
+            <li class="item">
+              <img src="/assets/images/song.png" alt="Служение">
+              <div class="content">
+                <!-- <span class="label">Прославление</span> -->
+                <h2 class="title">Прославление</h2>
+              </div>
+            </li>
+          </ul>
+          <button class="hero-arrow hero-arrow-prev" type="button">
+            ‹
+          </button>
+          <button class="hero-arrow hero-arrow-next" type="button">
+            ›
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-events" id="events">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-head__title">События</h2>
+        </div>
+        <div class="date-strip-wrap">
+          <button class="icon-btn" id="datePrev" type="button" aria-label="Раньше">
+            ‹
+          </button>
+          <div class="date-strip" id="dateStrip"></div>
+          <button class="icon-btn" id="dateNext" type="button" aria-label="Позже">
+            ›
+          </button>
+        </div>
+        <div class="event-list" id="eventList"></div>
+      </div>
+    </section>
+
+    <section class="addresses">
+      <div class="container">
+        <div class="addresses__inner">
+          <div id="map" class="addresses__map"></div>
+          <div class="addresses__card">
+            <h2 class="addresses__title">Адрес церкви<br>«Слово жизни Воронеж»</h2>
+            <h2 class="mob-addresses__title">Адрес церкви «Слово жизни Воронеж»</h2>
+            <ul class="addresses__list" id="address-list"></ul>
+            <!-- <a class="addresses__all" href="https://yandex.ru/maps/?rtext=~51.662921,39.183652&rtt=auto" target="_blank"
+              rel="noopener noreferrer">
+              Проложить маршрут</a> -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-copy">
+            <img class="footer-icon" src="/assets/icons/preview.png" alt="">
+            © 2026 Слово жизни — Воронеж. Все права защищены.
+          </div>
+          <div class="social-row">
+            <a href="https://vk.ru/wolrus_vrn" class="social__icon" aria-label="VK">
+              <svg class="social__img" viewBox="0 0 90.91 90.91" aria-hidden="true">
+                <path fill="currentColor"
+                  d="M90.91,45.45c0,25.1-20.35,45.45-45.45,45.45S0,70.56,0,45.45,20.35,0,45.45,0s45.45,20.35,45.45,45.45ZM71.45,33.67l-13.27.15c-2.04,6.67-3.36,11.68-10.15,14.38l-.97-14.02c-4.82-.85-9.35-.84-12.92.7,4.59,3.29,4.69,8.74,1.36,13.19-4.57-4.22-6.5-8.26-8.41-14.28l-11.72-.1c6.62,15.8,15.73,33.09,32.1,28.92-.6-1.9,1.56-5.98,2.77-5.12l7.44,5.28c4.88.76,8.56.63,14.11-.21-1.84-5.86-8.05-8.03-9.47-11.7-.89-2.29,8.31-8.7,9.13-17.2Z">
+                </path>
+              </svg>
+            </a>
+            <a href="https://t.me/wolrusvrn" class="social__icon" aria-label="Telegram">
+              <svg class="social__img" viewBox="0 0 90.93 90.92" aria-hidden="true">
+                <path fill="currentColor"
+                  d="M90.93,45.46c0,25.11-20.35,45.46-45.46,45.46S0,70.57,0,45.46,20.35,0,45.46,0s45.46,20.35,45.46,45.46ZM40.18,57.55l14.94,9.9c.78.52,3.26.79,4.09.34.66-.36,1.84-2.05,2-3.03l5.32-32.82c.19-1.19-.23-3.53-1.04-4.06s-2.66-.43-4.06-.2l-41.91,17.59-2.4,3.09c4.77,2.06,10.47,4.88,14.63,3.13,8.17-3.43,13.44-10.14,22.27-13.22-6.28,8.97-18.68,14.8-13.82,19.27Z">
+                </path>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <p class="footer-note">
+          Местная религиозная организация Церковь христиан веры евангельской (пятидесятников) «Слово жизни» г. Воронежа,
+          ИНН 3665062010,
+          ОГРН 1103600001097, зарегистрирована в Минюсте РФ, бланк № 39 0631, учетный № 3611010008, дата выдачи
+          23.07.2010 г.
+        </p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.5.3/papaparse.min.js"></script>
+  <script src="https://api-maps.yandex.ru/v3/?apikey=9d8e2d46-26ef-496e-8fdf-9ca1f9d434ac&lang=ru_RU"></script>
+  <script src="/js/main.js"></script>
+
+</body>
+
+</html>
