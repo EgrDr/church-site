@@ -869,6 +869,71 @@ align-items: flex-start;
 }
 }
 
+.call-btn {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 1;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 14px 24px;
+  border-radius: 35px;
+
+  background-color: var(--color-accent);
+  color: var(--color-bg);
+  font-family: var(--montserrat-font);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+
+  box-shadow: 0 8px 24px rgba(232, 161, 58, .35);
+  transition: transform .2s ease, box-shadow .2s ease, background-color .2s ease;
+}
+
+.call-btn:hover {
+  background-color: var(--color-accent-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(232, 161, 58, .45);
+}
+
+.call-btn:active {
+  transform: translateY(0);
+}
+
+.call-btn svg {
+  flex-shrink: 0;
+}
+
+.call-btn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: 0 0 0 0 rgba(232, 161, 58, .6);
+  animation: callPulse 2s infinite;
+  pointer-events: none;
+}
+
+@keyframes callPulse {
+  70%  { box-shadow: 0 0 0 14px rgba(232, 161, 58, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(232, 161, 58, 0); }
+}
+
+@media (max-width: 768px) {
+  .call-btn {
+    right: 16px;
+    bottom: 16px;
+    padding: 12px 18px;
+    gap: 8px;
+    font-size: 14px;
+  }
+}
+
 /* ----------------------ABOUT----------------------- */
 
 .about__hero {
@@ -1015,10 +1080,6 @@ align-items: flex-start;
   }
 }
 
-/* ========================================
-  ВИДЕНИЕ И ЦЕННОСТИ
-======================================== */
-
 .vision {
   padding: 80px 0;
   background-color: rgb(243 243 243 / 79%);
@@ -1032,16 +1093,12 @@ align-items: flex-start;
   margin-bottom: 60px;
 }
 
-/* Список разделов */
-
 .vision-list {
   max-width: 1265px;
   margin: 0 auto;
   padding: 0 24px;
   list-style: none;
 }
-
-/* Отдельный пункт */
 
 .vision-item {
   margin-bottom: 80px;
@@ -1051,16 +1108,12 @@ align-items: flex-start;
   margin-bottom: 0;
 }
 
-/* Заголовок */
-
 .vision-item__title {
   font-size: 24px;
   font-weight: 400;
   line-height: 1.2;
   margin-bottom: 24px;
 }
-
-/* Основной текст */
 
 .vision-item__text {
   max-width: 850px;
@@ -1070,10 +1123,6 @@ align-items: flex-start;
   color: var(--color-text);
   margin-bottom: 28px;
 }
-
-/* ========================================
-   ЦИТАТЫ
-======================================== */
 
 .vision-item__quote {
   max-width: 650px;
@@ -1097,10 +1146,6 @@ align-items: flex-start;
   font-weight: 600;
   color: var(--color-text-muted);
 }
-
-/* ========================================
-   ДО 1024px
-======================================== */
 
 @media (max-width: 1024px) {
 
@@ -1132,11 +1177,6 @@ align-items: flex-start;
   font-size: 13px;
 }
 }
-
-
-/* ========================================
-   ДО 768px
-======================================== */
 
 @media (max-width: 768px) {
 
